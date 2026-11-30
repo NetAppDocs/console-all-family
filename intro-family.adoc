@@ -116,6 +116,14 @@ link:https://docs.netapp.com/us-en/console-local/concept-netapp-console-local.ht
 | No
 | Yes
 
+| ONTAP upgrades
+| Yes
+| Yes
+
+| ONTAP MetroCluster
+| No
+| Yes
+
 |===
 
 === Console setup and security
