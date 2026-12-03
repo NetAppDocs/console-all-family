@@ -10,7 +10,8 @@ summary: "Compare NetApp Console (SaaS) with NetApp Console local deployment, a 
 :linkattrs:
 :imagesdir: ./media/
 
-NOTE: Choose NetApp Console if you manage cloud and on-premises environments and want NetApp to handle platform infrastructure. Choose NetApp Console local deployment if you manage a large on-premises storage environment and need policy-driven storage management and management traffic that stays in your own infrastructure.
+[.lead]
+Choose NetApp Console if you manage cloud and on-premises environments and want NetApp to handle platform infrastructure. Choose NetApp Console local deployment if you manage a large on-premises storage environment and need policy-driven storage management and management traffic that stays in your own infrastructure.
 
 == NetApp Console
 
