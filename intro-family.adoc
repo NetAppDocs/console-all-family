@@ -51,8 +51,6 @@ Configure email and webhook notification channels so that alerts reach the right
 
 Console local deployment supports on-premises ONTAP clusters, StorageGRID and E-Series systems, NetApp Backup and Recovery, and link:https://docs.netapp.com/us-en/console-local/task-disaster-rec-setup.html[NetApp Disaster Recovery^]. It integrates with Active Directory and supports multi-factor authentication for local users.
 
-Console local deployment is best suited for organizations with large on-premises ONTAP environments that require policy-driven provisioning, automated compliance checks, and full data sovereignty.
-
 link:https://docs.netapp.com/us-en/console-local/concept-netapp-console-local.html[Learn about NetApp Console local deployment^].
 
 == Feature comparison
